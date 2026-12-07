@@ -1,0 +1,37 @@
+% TABLE I: DATASET SUMMARY
+\begin{table}[htbp]
+\caption{HURDAT2 Satellite-Era Dataset Splits (1980--2023)}
+\begin{center}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Split} & \textbf{Years} & \textbf{Sliding Windows} \\
+\hline
+Training & 1980--2014 & 8,855 \\
+Validation & 2015--2018 & 1,433 \\
+Testing & 2019--2023 & 1,977 \\
+\hline
+\textbf{Total} & \textbf{1980--2023} & \textbf{12,265} \\
+\hline
+\end{tabular}
+\label{tab:dataset}
+\end{center}
+\end{table}
+
+% TABLE II: FORECAST PERFORMANCE COMPARISON
+\begin{table*}[htbp]
+\caption{Test Set Forecast Performance: Unidirectional LSTM vs. Bi-LSTM (2019--2023)}
+\begin{center}
+\begin{tabular}{|c|cc|cc|cc|}
+\hline
+\textbf{Lead} & \multicolumn{2}{c|}{\textbf{Track MAE (km)}} & \multicolumn{2}{c|}{\textbf{Wind RMSE (kt)}} & \multicolumn{2}{c|}{\textbf{Pressure RMSE (hPa)}} \\
+\textbf{Time} & \textit{LSTM} & \textit{Bi-LSTM} & \textit{LSTM} & \textit{Bi-LSTM} & \textit{LSTM} & \textit{Bi-LSTM} \\
+\hline
+6h & 167.8 & 153.7 & 6.79 & 5.73 & 4.31 & 4.20 \\
+12h & 168.4 & 150.8 & 8.62 & 8.25 & 5.84 & 5.76 \\
+18h & 220.2 & 203.6 & 10.87 & 10.71 & 7.71 & 7.56 \\
+24h & 295.3 & 279.0 & 12.84 & 12.68 & 9.34 & 9.10 \\
+\hline
+\end{tabular}
+\label{tab:results}
+\end{center}
+\end{table*}
